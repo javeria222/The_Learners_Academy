@@ -2,7 +2,7 @@
 
 A responsive landing page and institute website for **The Learner's Academy** in Karachi, built to showcase academic programs, tutoring options, campus facilities, parent/student testimonials, and direct consultation inquiries[cite: 1, 2, 3, 5, 6, 7].
 
-**Live Demo:** [https://the-learners-academy.vercel.app/](https://the-learners-academy.vercel.app/)[cite: 1]
+**Live Demo:** [https://the-learners-academy.vercel.app/](https://the-learners-academy.vercel.app/)
 
 ---
 
@@ -38,4 +38,4 @@ A responsive landing page and institute website for **The Learner's Academy** in
 ├── package-lock.json
 ├── package.json
 └── style.css
-```[cite: 8]
+```
