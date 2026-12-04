@@ -56,6 +56,7 @@ body.fade-out {
   transform-origin: center bottom;
 }
 .reveal.is-visible.tilt-card:hover {
-  transform: translateY(-8px) rotate(-2.5deg) scale(1.02);
+  /* Increased from -2.5deg to -6deg */
+  transform: translateY(-10px) rotate(-6deg) scale(1.03);
   box-shadow: 0 22px 50px -10px rgba(15, 42, 94, 0.30);
 }
